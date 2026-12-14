@@ -1,0 +1,13 @@
+vendor
+node_modules
+.git
+storage/logs/*
+
+.env
+.env.*
+auth.json
+storage/*.key
+**/*.sql
+**/*.sql.gz
+**/*.dump
+**/*.backup
